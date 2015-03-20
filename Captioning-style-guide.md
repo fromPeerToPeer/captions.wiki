@@ -19,3 +19,8 @@ In Aegisub, there's a CPS column which shows the value for each individual capti
 If the CPS value is 15 or less, the cell has a white background meaning that the caption will be visible for long enough to read all of the text. 
 If the CPS value is 16 or more, the background goes pink or red.
 This indicates that the caption will not be visible for long enough to read.
+
+15 characters per second is a guideline, but it won't always be possible.
+If the dialogue on screen is delivered very quickly, then it may be necessary to let the CPS value go higher.
+For quick readers, a CPS value as high as 25 may be tolerable.
+For slower readers, there's always the option of playing the video at reduced speed, so as to give longer to read each caption.
