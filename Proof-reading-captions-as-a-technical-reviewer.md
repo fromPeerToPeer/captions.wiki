@@ -1,5 +1,8 @@
 As a technical reviewer, your job is to proof-read the captions for our videos. That means watching the video with captions enabled, and correcting any mistakes that you notice. The captions are provided as a SubRipText (.srt) file, which is a plain text format. You can make corrections using your choice of text editor.
 
+
+## Meet the SubRip text format
+
 Here's a snippet from an `.srt` file:
 
     1
