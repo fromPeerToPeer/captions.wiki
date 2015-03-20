@@ -69,6 +69,26 @@ You'll notice that the captions aren't always 100% verbatim, and that's ok!
 We don't want our technical reviewers adding back in those words that our transcriptionist carefully omitted.
 Focus your attention instead on the technical language that our transcriptionist may have misheard.
 
+## Formatting the SubRip Text file
+
+When modifying the .srt file, try to follow these constraints:
+
+* caption text should not exceed 42 characters per line (important!)
+* each caption should contain no more than two lines of text (relaxed)
+* captions should be separated by one blank line
+* there should be no trailing whitespace at the end of a line
+
+Sometimes you'll replace the word `inaudible` with a long phrase of text ([example](https://github.com/fromPeerToPeer/captions/commit/2d1b3b9b3398577b1ccceb81a39b7997e683250a)), which may cause the caption to exceed the two-line limit.
+Don't worry if this happens!
+Our transcriptionist will review your changes and fix any formatting errors that you introduce.
+That may involve breaking one caption into two, then timestamping the new captions.
+It's fiddly, and we don't want our technical reviewers to have to deal with that!
+
+(Our transcriptionist also follows guidelines on how long a caption should be visible for.
+You don't need to understand that constraint, but if you're curious you can check out the [Peer to Peer captioning style-guide][style-guide].)
+
 ## Submit your changes as a pull request
 
 When you've finished reviewing the portion of video you were assigned, you can submit your changes as a [pull request](https://help.github.com/articles/using-pull-requests/).
+
+[style-guide]: https://github.com/fromPeerToPeer/captions/wiki/captioning-style-guide
