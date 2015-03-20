@@ -24,3 +24,7 @@ This indicates that the caption will not be visible for long enough to read.
 If the dialogue on screen is delivered very quickly, then it may be necessary to let the CPS value go higher.
 For quick readers, a CPS value as high as 25 may be tolerable.
 For slower readers, there's always the option of playing the video at reduced speed, so as to give longer to read each caption.
+
+## Resources
+
+* [Channel 4 subtitling guidelines](http://www.channel4.com/media/documents/corporate/foi-docs/SG_FLP.pdf)
