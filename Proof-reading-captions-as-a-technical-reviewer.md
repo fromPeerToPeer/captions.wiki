@@ -32,7 +32,25 @@ Each caption is made up of 3 things:
 * the timestamps, marking the start and end times for each caption
 * the caption text
 
-As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings right.
+As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings
+
+## Making a correction
+
+As you watch the video pay close attention to the captions. When you notice a mistake in the captions text, follow these steps to make a correction:
+
+* pause the video
+* take a note of the video timestamp where you noticed the mistake
+* open the `.srt` file in a text editor
+* navigate to the caption containing the mistake
+* correct the text (try to avoid changing timestamps or caption numbers)
+* save the file
+* commit the change into git, briefly describing the correction
+
+Here are a few example corrections:
+
+* [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce)
+* [s/inaudible/closing brace](https://github.com/fromPeerToPeer/captions/commit/3baf46871133c60a4fb36f47feeeb19e15117c24)
+* [s/inaudible/and then mutating it to add them](https://github.com/fromPeerToPeer/captions/commit/db5964025707e73d6eba476253b2f58247700e91)
 
 ## Submit your changes as a pull request
 
