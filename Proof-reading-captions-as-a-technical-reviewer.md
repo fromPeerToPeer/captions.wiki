@@ -52,6 +52,10 @@ Here are a few example corrections:
 * [s/inaudible/closing brace](https://github.com/fromPeerToPeer/captions/commit/3baf46871133c60a4fb36f47feeeb19e15117c24)
 * [s/inaudible/and then mutating it to add them](https://github.com/fromPeerToPeer/captions/commit/db5964025707e73d6eba476253b2f58247700e91)
 
+## Discerning between `inaudible` and `[inaudible]`
+
+With recorded speech it's sometimes hard to tell what the speaker is saying. Our transcriptionist uses the word `inaudible` as a placeholder for something that she couldn't make out. If you think that you can tell what the speaker is saying, please replace `inaudible` with what you hear. If you can't tell what the speaker is saying, please change `inaudible` to `[inaudible]`. If the speaker is actually saying the word 'inaudible', then just leave it unchanged!
+
 ## Submit your changes as a pull request
 
 When you've finished reviewing the portion of video you were assigned, you can submit your changes as a [pull request](https://help.github.com/articles/using-pull-requests/).
