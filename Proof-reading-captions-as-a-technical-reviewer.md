@@ -51,6 +51,7 @@ Here are a few example corrections:
 * [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce)
 * [s/inaudible/closing brace](https://github.com/fromPeerToPeer/captions/commit/3baf46871133c60a4fb36f47feeeb19e15117c24)
 * [s/inaudible/and then mutating it to add them](https://github.com/fromPeerToPeer/captions/commit/db5964025707e73d6eba476253b2f58247700e91)
+* [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd)
 * [s/inaudible/[inaudible]](https://github.com/fromPeerToPeer/captions/commit/c962bece00673ca105bc354dd24b00ed767ecb35)
 
 ## Discerning between `inaudible` and `[inaudible]`
