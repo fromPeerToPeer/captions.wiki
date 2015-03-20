@@ -1,5 +1,17 @@
 As a technical reviewer, your job is to proof-read the captions for our videos. That means watching the video with captions enabled, and correcting any mistakes that you notice. The captions are provided as a SubRipText (.srt) file, which is a plain text format. You can make corrections using your choice of text editor.
 
+You will be assigned a 15-30 minute portion of video to review. We get full coverage by assigning different portions of video to other technical reviewers. If the video runs for 90 minutes and we get six volunteer technical reviewers, each person will be assigned a 15 minute portion. Whereas if we get three volunteers, each person will be assigned a 30 minute portion of video to review.
+
+## Get ready to review
+
+Before you begin reviewing captions you'll have to:
+
+* download the video (you should receive a link in an email from SendOwl)
+* create your own fork of the captions repository and clone it locally
+* install the VLC media player
+* open the video and `.srt` files using VLC media player
+
+When you've done all of that, you're ready to start proof-reading captions.
 
 ## Meet the SubRip text format
 
