@@ -33,3 +33,7 @@ Each caption is made up of 3 things:
 * the caption text
 
 As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings right.
+
+## Submit your changes as a pull request
+
+When you've finished reviewing the portion of video you were assigned, you can submit your changes as a [pull request](https://help.github.com/articles/using-pull-requests/).
