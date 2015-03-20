@@ -1,4 +1,4 @@
-We provide captions in SubRip format, as `.srt` files. To watch our videos with captions enabled, you will have to use a media player that supports this format. We recommend using the VLC media player.
+To watch our videos with captions enabled, you will have to use a media player that supports SubRip formatted captions. We recommend using the VLC media player.
 
 ## Download VLC media player
 
