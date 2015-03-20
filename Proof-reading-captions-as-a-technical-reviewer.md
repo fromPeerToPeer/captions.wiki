@@ -56,6 +56,19 @@ Here are a few example corrections:
 
 With recorded speech it's sometimes hard to tell what the speaker is saying. Our transcriptionist uses the word `inaudible` as a placeholder for something that she couldn't make out. If you think that you can tell what the speaker is saying, please replace `inaudible` with what you hear. If you can't tell what the speaker is saying, please change `inaudible` to `[inaudible]`. If the speaker is actually saying the word 'inaudible', then just leave it unchanged!
 
+## Captions should not be 100% verbatim
+
+The dialogue in Peer to Peer videos is *ad lib* (i.e. not scripted).
+As you'd expect, it contains all sorts of mistakes, crutch words, and false starts.
+If we transcribed everything exactly as it was spoken then it would make for unpleasant reading.
+We want our captions to clearly communicate the speaker's intent, and we can get more clarity by leaving certain words out.
+Accuracy is important, but clarity takes precedence.
+
+Our transcriptionist has a good ear for what's relevant and what's not.
+You'll notice that the captions aren't always 100% verbatim, and that's ok!
+We don't want our technical reviewers adding back in those words that our transcriptionist carefully omitted.
+Focus your attention instead on the technical language that our transcriptionist may have misheard.
+
 ## Submit your changes as a pull request
 
 When you've finished reviewing the portion of video you were assigned, you can submit your changes as a [pull request](https://help.github.com/articles/using-pull-requests/).
