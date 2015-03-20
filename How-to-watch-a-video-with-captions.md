@@ -12,3 +12,12 @@ Open the video file in VLC:
 
 ![On os x, use "Open with VLC" to open a video in VLC](https://raw.githubusercontent.com/fromPeerToPeer/captions/master/images/open-with-vlc.png)
 
+In VLC, select the menu item `Video > Subtitles Track > Open file...`
+
+![In VLC, select the menu item Video > Subtitles Track > Open file...](https://raw.githubusercontent.com/fromPeerToPeer/captions/master/images/open-subtitles-track.png)
+
+Use the file browser to select the `.srt` file containing captions for the video.
+
+When you press play, you should now be able to see captions:
+
+![Screenshot showing VLC playing a video with captions enabled](https://raw.githubusercontent.com/fromPeerToPeer/captions/master/images/video-with-captions.png)
