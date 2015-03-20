@@ -27,4 +27,5 @@ For slower readers, there's always the option of playing the video at reduced sp
 
 ## Resources
 
+* [Amara - best practices for subtitling videos](http://about.amara.org/2011/08/09/best-practices-for-subtitling-videos/)
 * [Channel 4 subtitling guidelines](http://www.channel4.com/media/documents/corporate/foi-docs/SG_FLP.pdf)
