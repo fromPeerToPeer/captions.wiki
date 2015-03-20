@@ -11,6 +11,8 @@ Before you begin reviewing captions you'll have to:
 * install the VLC media player
 * open the video and `.srt` files using VLC media player
 
+Read our [how to watch a video with captions](https://github.com/fromPeerToPeer/captions/wiki/How-to-watch-a-video-with-captions) article for help getting set up with VLC media player.
+
 When you've done all of that, you're ready to start proof-reading captions.
 
 ## Meet the SubRip text format
