@@ -32,7 +32,7 @@ Each caption is made up of 3 things:
 * the timestamps, marking the start and end times for each caption
 * the caption text
 
-As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings
+As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings right.
 
 ## Making a correction
 
