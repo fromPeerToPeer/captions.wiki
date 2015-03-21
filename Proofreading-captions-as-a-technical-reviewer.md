@@ -40,10 +40,15 @@ As a technical reviewer, we ask that you pay attention only to the caption text.
 
 ## What to look for
 
+* technical terminology that has been transcribed incorrectly
+* technical terminology that our transcriptionist has marked as `inaudible`, but you can make out
+* spelling mistakes (we use US English)
+* grammatical errors (only if you are certain!)
+
 Here are a few example corrections:
 
-* [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce)
-* [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd)
+* [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce) (incorrectly transcribed technical term)
+* [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd) (grammatical error)
 
 ### Discerning between `inaudible` and `[inaudible]`
 
