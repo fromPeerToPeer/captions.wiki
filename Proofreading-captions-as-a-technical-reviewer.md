@@ -1,6 +1,8 @@
-As a technical reviewer, your job is to proofread the captions for our videos. That means watching the video with captions enabled, and correcting any mistakes that you notice. The captions are provided as a SubRipText (.srt) file, which is a plain text format. You can make corrections using your choice of text editor.
+As a technical reviewer, your job is to proofread the captions for our videos. That means watching the video with captions enabled, and correcting any mistakes that you notice. Our transcriptionist does a great job of capturing the conversation, but a lot of the technical terminology is unfamiliar to her. We need you to check that the technical terminology is correct.
 
-You will be assigned a 15-30 minute portion of video to review. We get full coverage by assigning different portions of video to other technical reviewers. If the video runs for 90 minutes and we get six volunteer technical reviewers, each person will be assigned a 15 minute portion. Whereas if we get three volunteers, each person will be assigned a 30 minute portion of video to review.
+You will be assigned a 15-30 minute portion of video to review. We get full coverage by assigning different portions of video to other technical reviewers.
+
+The captions are provided as a SubRipText (.srt) file, which is a plain text format. You can make corrections using your choice of text editor.
 
 ## Get ready to review
 
