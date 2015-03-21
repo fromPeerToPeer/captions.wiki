@@ -90,18 +90,15 @@ As you watch the video pay close attention to the captions. When you notice a mi
 When modifying the .srt file, try to follow these constraints:
 
 * caption text should not exceed 42 characters per line (important!)
-* each caption should contain no more than two lines of text (relaxed)
 * captions should be separated by one blank line
 * there should be no trailing whitespace at the end of a line
 
-Sometimes you'll replace the word `inaudible` with a long phrase of text ([example](https://github.com/fromPeerToPeer/captions/commit/2d1b3b9b3398577b1ccceb81a39b7997e683250a)), which may cause the caption to exceed the two-line limit.
-Don't worry if this happens!
-Our transcriptionist will review your changes and fix any formatting errors that you introduce.
-That may involve breaking one caption into two, then timestamping the new captions.
-It's fiddly, and we don't want our technical reviewers to have to deal with that!
+Sometimes you'll replace the word `inaudible` with a long phrase of text ([example](https://github.com/fromPeerToPeer/captions/commit/2d1b3b9b3398577b1ccceb81a39b7997e683250a)).
+Try to break the caption text into two or more lines, each containing no more than 42 characters.
+Our transcriptionist will review your changes and fix any formatting errors that you introduce, but you can make it easy for them by sticking to these guidelines.
 
 (Our transcriptionist also follows guidelines on how long a caption should be visible for.
-You don't need to understand that constraint, but if you're curious you can check out the [Peer to Peer captioning style-guide][style-guide].)
+You don't need to understand these constraints, but if you're curious you can check out the [Peer to Peer captioning style-guide][style-guide].)
 
 ## Submit your changes as a pull request
 
