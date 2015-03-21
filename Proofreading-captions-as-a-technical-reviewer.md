@@ -17,7 +17,7 @@ Read our [how to watch a video with captions](https://github.com/fromPeerToPeer/
 
 When you've done all of that, you're ready to start proofreading captions.
 
-## Meet the SubRip text format
+### Meet the SubRip text format
 
 Here's a snippet from an `.srt` file:
 
@@ -38,6 +38,25 @@ Each caption is made up of 3 things:
 
 As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings right.
 
+## What to look for
+
+### Discerning between `inaudible` and `[inaudible]`
+
+With recorded speech it's sometimes hard to tell what the speaker is saying. Our transcriptionist uses the word `inaudible` as a placeholder for something that she couldn't make out. If you think that you can tell what the speaker is saying, please replace `inaudible` with what you hear. If you can't tell what the speaker is saying, please change `inaudible` to `[inaudible]`. If the speaker is actually saying the word 'inaudible', then just leave it unchanged!
+
+### Captions should not be 100% verbatim
+
+The dialogue in Peer to Peer videos is *ad lib* (i.e. not scripted).
+As you'd expect, it contains all sorts of mistakes, crutch words, and false starts.
+If we transcribed everything exactly as it was spoken then it would make for unpleasant reading.
+We want our captions to clearly communicate the speaker's intent, and we can get more clarity by leaving certain words out.
+Accuracy is important, but clarity takes precedence.
+
+Our transcriptionist has a good ear for what's relevant and what's not.
+You'll notice that the captions aren't always 100% verbatim, and that's ok!
+We don't want our technical reviewers adding back in those words that our transcriptionist carefully omitted.
+Focus your attention instead on the technical language that our transcriptionist may have misheard.
+
 ## Making a correction
 
 As you watch the video pay close attention to the captions. When you notice a mistake in the captions text, follow these steps to make a correction:
@@ -57,23 +76,6 @@ Here are a few example corrections:
 * [s/inaudible/and then mutating it to add them](https://github.com/fromPeerToPeer/captions/commit/db5964025707e73d6eba476253b2f58247700e91)
 * [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd)
 * [s/inaudible/[inaudible]](https://github.com/fromPeerToPeer/captions/commit/c962bece00673ca105bc354dd24b00ed767ecb35)
-
-## Discerning between `inaudible` and `[inaudible]`
-
-With recorded speech it's sometimes hard to tell what the speaker is saying. Our transcriptionist uses the word `inaudible` as a placeholder for something that she couldn't make out. If you think that you can tell what the speaker is saying, please replace `inaudible` with what you hear. If you can't tell what the speaker is saying, please change `inaudible` to `[inaudible]`. If the speaker is actually saying the word 'inaudible', then just leave it unchanged!
-
-## Captions should not be 100% verbatim
-
-The dialogue in Peer to Peer videos is *ad lib* (i.e. not scripted).
-As you'd expect, it contains all sorts of mistakes, crutch words, and false starts.
-If we transcribed everything exactly as it was spoken then it would make for unpleasant reading.
-We want our captions to clearly communicate the speaker's intent, and we can get more clarity by leaving certain words out.
-Accuracy is important, but clarity takes precedence.
-
-Our transcriptionist has a good ear for what's relevant and what's not.
-You'll notice that the captions aren't always 100% verbatim, and that's ok!
-We don't want our technical reviewers adding back in those words that our transcriptionist carefully omitted.
-Focus your attention instead on the technical language that our transcriptionist may have misheard.
 
 ## Formatting the SubRip Text file
 
