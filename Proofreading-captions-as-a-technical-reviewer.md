@@ -40,9 +40,20 @@ As a technical reviewer, we ask that you pay attention only to the caption text.
 
 ## What to look for
 
+Here are a few example corrections:
+
+* [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce)
+* [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd)
+
 ### Discerning between `inaudible` and `[inaudible]`
 
 With recorded speech it's sometimes hard to tell what the speaker is saying. Our transcriptionist uses the word `inaudible` as a placeholder for something that she couldn't make out. If you think that you can tell what the speaker is saying, please replace `inaudible` with what you hear. If you can't tell what the speaker is saying, please change `inaudible` to `[inaudible]`. If the speaker is actually saying the word 'inaudible', then just leave it unchanged!
+
+Example corrections:
+
+* [s/inaudible/closing brace](https://github.com/fromPeerToPeer/captions/commit/3baf46871133c60a4fb36f47feeeb19e15117c24)
+* [s/inaudible/and then mutating it to add them](https://github.com/fromPeerToPeer/captions/commit/db5964025707e73d6eba476253b2f58247700e91)
+* [s/inaudible/[inaudible]](https://github.com/fromPeerToPeer/captions/commit/c962bece00673ca105bc354dd24b00ed767ecb35)
 
 ### Captions should not be 100% verbatim
 
@@ -68,14 +79,6 @@ As you watch the video pay close attention to the captions. When you notice a mi
 * correct the text (try to avoid changing timestamps or caption numbers)
 * save the file
 * commit the change into git, briefly describing the correction
-
-Here are a few example corrections:
-
-* [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce)
-* [s/inaudible/closing brace](https://github.com/fromPeerToPeer/captions/commit/3baf46871133c60a4fb36f47feeeb19e15117c24)
-* [s/inaudible/and then mutating it to add them](https://github.com/fromPeerToPeer/captions/commit/db5964025707e73d6eba476253b2f58247700e91)
-* [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd)
-* [s/inaudible/[inaudible]](https://github.com/fromPeerToPeer/captions/commit/c962bece00673ca105bc354dd24b00ed767ecb35)
 
 ## Formatting the SubRip Text file
 
