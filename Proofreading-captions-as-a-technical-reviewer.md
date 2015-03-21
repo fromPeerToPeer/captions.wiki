@@ -1,4 +1,4 @@
-As a technical reviewer, your job is to proof-read the captions for our videos. That means watching the video with captions enabled, and correcting any mistakes that you notice. The captions are provided as a SubRipText (.srt) file, which is a plain text format. You can make corrections using your choice of text editor.
+As a technical reviewer, your job is to proofread the captions for our videos. That means watching the video with captions enabled, and correcting any mistakes that you notice. The captions are provided as a SubRipText (.srt) file, which is a plain text format. You can make corrections using your choice of text editor.
 
 You will be assigned a 15-30 minute portion of video to review. We get full coverage by assigning different portions of video to other technical reviewers. If the video runs for 90 minutes and we get six volunteer technical reviewers, each person will be assigned a 15 minute portion. Whereas if we get three volunteers, each person will be assigned a 30 minute portion of video to review.
 
@@ -13,7 +13,7 @@ Before you begin reviewing captions you'll have to:
 
 Read our [how to watch a video with captions](https://github.com/fromPeerToPeer/captions/wiki/How-to-watch-a-video-with-captions) article for help getting set up with VLC media player.
 
-When you've done all of that, you're ready to start proof-reading captions.
+When you've done all of that, you're ready to start proofreading captions.
 
 ## Meet the SubRip text format
 
