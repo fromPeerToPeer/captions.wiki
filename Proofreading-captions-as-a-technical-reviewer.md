@@ -38,6 +38,16 @@ Each caption is made up of 3 things:
 
 As a technical reviewer, we ask that you pay attention only to the caption text. Our transcriptionist is responsible for getting the timings right.
 
+Your text editor may not have built-in support for .srt files. If you want to enable syntax highlighting for you text editor, check out these links:
+
+* for Sublime Text: [Sublime-Subtitles-Highligher][]
+* for Vim: [vim-subrip][]
+* for emacs: [srt-mode][]
+
+[Sublime-Subtitles-Highligher]: https://github.com/NicolasCambas/Sublime-Subtitles-Highlighter
+[vim-subrip]: https://github.com/nelstrom/vim-subrip
+[srt-mode]: https://github.com/pft/elisp-assorted/blob/master/srt-mode.el
+
 ## What to look for
 
 * technical terminology that has been transcribed incorrectly
