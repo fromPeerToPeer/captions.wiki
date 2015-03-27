@@ -65,6 +65,9 @@ Here are a few example corrections:
 
 ### Make spoken terms resemble written terms
 
+Try to make the captions mirror the idioms used in code. That means following the punctuation and capitalization styles for the programming language.
+For example, the Haskell expression `Set.map` might read "set dot map" if transcribed verbatim. We'd prefer to have the caption read "Set.map", to reflect the way it's written in code.
+
 Suppose that the guest in the video writes this method:
 
     def terminal_count
@@ -79,12 +82,14 @@ We'd prefer to have the captions follow how the code is written, like this:
 
 > leaf_count depth is MAX_DEPTH
 
-To make corrections like this you have to follow what's happening in the screencast as well as reading the captions. It's not easy!
+To make corrections like this you have to follow what's happening in the screencast as well as reading the captions.
 
 Example corrections:
 
 * [s/{append,add} child/{append,add}_child](https://github.com/fromPeerToPeer/captions/commit/992c449ba58e3bfaae1032144a607b04cd8922d9)
 * [Turn 'method name' into method_name](https://github.com/fromPeerToPeer/captions/commit/ed5fd5592cc18c7c906ccc7d7a0d50edd7842f25)
+* [write file and directory names as they appear in the editor](https://github.com/fromPeerToPeer/captions/commit/a4d326a36a217a6b50bd350d76ccdc4a8c5334f1)
+* [write the function and class names as they appear in the code](https://github.com/fromPeerToPeer/captions/commit/3c912a878828a58a1d54c1cf8bcb85bc025277ed)
 
 ### Discerning between `inaudible` and `[inaudible]`
 
