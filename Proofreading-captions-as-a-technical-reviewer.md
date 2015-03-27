@@ -58,9 +58,9 @@ Your text editor may not have built-in support for .srt files. If you want to en
 Here are a few example corrections:
 
 * [s/recurser/recursively](https://github.com/fromPeerToPeer/captions/commit/9b656b8b5ea1e490fffd7c9e75dec7b36d6a43ce) (incorrectly transcribed technical term)
-* [s/low path/load path](https://github.com/nicoder/captions/commit/60d9453526c5a1b795af419a9f7cc79fe6b82de0)
-* [s/git in it/git init](https://github.com/mudge/captions/commit/6c96858c86fc6855e093efd80796efa36ec01ef9)
-* [s/them/Vim](https://github.com/nicoder/captions/commit/82dec811e6bae3e66ea15a2a9566e0f6e246c2ca)
+* [s/low path/load path](https://github.com/fromPeerToPeer/captions/commit/60d9453526c5a1b795af419a9f7cc79fe6b82de0)
+* [s/git in it/git init](https://github.com/fromPeerToPeer/captions/commit/6c96858c86fc6855e093efd80796efa36ec01ef9)
+* [s/them/Vim](https://github.com/fromPeerToPeer/captions/commit/82dec811e6bae3e66ea15a2a9566e0f6e246c2ca)
 * [s/whose/who's](https://github.com/fromPeerToPeer/captions/commit/0fc8c0441edc52d61c311d720b0855787f0caebd) (grammatical error)
 
 ### Make spoken terms resemble written terms
@@ -83,7 +83,7 @@ To make corrections like this you have to follow what's happening in the screenc
 
 Example corrections:
 
-* [s/{append,add} child/{append,add}_child](https://github.com/jbcden/captions/commit/992c449ba58e3bfaae1032144a607b04cd8922d9)
+* [s/{append,add} child/{append,add}_child](https://github.com/fromPeerToPeer/captions/commit/992c449ba58e3bfaae1032144a607b04cd8922d9)
 * [Turn 'method name' into method_name](https://github.com/fromPeerToPeer/captions/commit/ed5fd5592cc18c7c906ccc7d7a0d50edd7842f25)
 
 ### Discerning between `inaudible` and `[inaudible]`
