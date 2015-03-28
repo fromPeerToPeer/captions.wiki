@@ -31,6 +31,8 @@ You can interact with GitHub in two different ways:
 The GitHub app lets you commit changes to your local git repository (sometimes called the 'working copy').
 The github.com website lets you browse the shared repository, where everybody's changes come together.
 
+## Outline of workflow
+
 * ensure that Aegisub is not running
 * synchronise changes from github.com to local repository
 * open the .srt file in Aegisub, and load the video
