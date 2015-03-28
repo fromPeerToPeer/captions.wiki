@@ -1,4 +1,19 @@
-We use GitHub to collaborate together on captioning work.
+This document introduces some of the tools that we use for creating and editing captions collaboratively.
+
+We use Aegisub to create and edit `.srt` files, and we use GitHub to collaborate together on captioning work.
+
+## Introducing Aegisub
+
+[Aegisub][] is a free, cross-platform open source tool for creating and modifying subtitles.
+
+Aegisub has its own native file format, which uses the (slightly unfortunate) `.ass` suffix.
+If you create subtitles in the `.ass` format, you can export them to other subtitle file formats, including `.srt` (SubRip Text) files.
+
+You can also open `.srt` files in Aegisub.
+Having opened an `.srt` file, you can make changes and save them, and Aegisub will write the changes in `.srt` format.
+This workflow makes it possible to work directly with `.srt` files, without having to mess around with `.ass` files and exporting them to `.srt` format.
+
+[Aegisub]: http://www.aegisub.org/
 
 ## Introducing GitHub
 
