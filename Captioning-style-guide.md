@@ -11,13 +11,14 @@ These are the house styles for captioning Peer to Peer videos.
 
 Captions are like subtitles that have been tailored for deaf and hard of hearing people.
 [Wikipedia makes this distinction][wiki]:
-[wiki]: http://en.wikipedia.org/wiki/Closed_captioning#Terminology
 
 > "Subtitles" assume the viewer can hear but cannot understand the language or accent. "Captions" aim to describe to the deaf and hard of hearing all significant audio content – spoken dialogue and non-speech information such as the identity of speakers – along with any significant music or sound effects.
 
 When creating captions for Peer to Peer videos, remember that they should make the content accessible for deaf people.
 Any sound or spoken word that is relevant to our hearing audience should be transcribed in the captions.
 If in doubt, try watching the video with captions enabled and sound muted and see if it makes sense!
+
+[wiki]: http://en.wikipedia.org/wiki/Closed_captioning#Terminology
 
 ### Use `[silence]` when nothing is spoken for a while
 
@@ -26,6 +27,28 @@ It's reasonable to let a second or so go by without captions, but if too much ti
 Don't leave them guessing.
 If 2 seconds go by without any speech, insert a caption containing the text `[silence]`.
 This reassures deaf viewers that they aren't missing out on information.
+
+### Don't omit spoken phrases just because they're visible on screen
+
+If someone reads text aloud that can be seen elsewhere on screen, that text should still be transcribed in the captions. 
+For example, say we have this passage:
+
+        [Camera shows Drew Neil and Tom Stuart]
+    DN: So Tom would you like to start by
+        reading out the problem?
+    TS: Sure, it says:
+        [Camera angle changes to show Tom's screen]
+
+Tom's screen shows a written problem statement, which he then reads aloud word for word.
+The captions should faithfully reproduce Tom's speech.
+It does mean that the words will be visible on screen in two places at once, but that's not a problem.
+The viewer can choose to read either text at their own pace.
+
+In our first draft captions for this video, the captions stopped when the text appeared on screen.
+That's inconsiderate to our deaf viewers.
+
+A hearing viewer watching the video (without captions enabled) might tune out the sound of Tom's voice and read the text at their own pace, or they might listen closely and read along with Tom.
+A deaf viewer watching the video with captions should be able to make the same choice.
 
 ### Characters per second (CPS)
 
