@@ -2,9 +2,30 @@ These are the house styles for captioning Peer to Peer videos.
 
 ## Guidelines at a glance
 
+* transcribe all significant audio content (spoken words, speaker ID, and any relevant sounds)
 * caption text should not exceed 42 characters per line
 * each caption should contain no more than two lines of text
 * characters-per-second (CPS) should not exceed 15
+
+## Transcribe all significant audio content
+
+Captions are like subtitles that have been tailored for deaf and hard of hearing people.
+[Wikipedia makes this distinction][wiki]:
+[wiki]: http://en.wikipedia.org/wiki/Closed_captioning#Terminology
+
+> "Subtitles" assume the viewer can hear but cannot understand the language or accent. "Captions" aim to describe to the deaf and hard of hearing all significant audio content – spoken dialogue and non-speech information such as the identity of speakers – along with any significant music or sound effects.
+
+When creating captions for Peer to Peer videos, remember that they should make the content accessible for deaf people.
+Any sound or spoken word that is relevant to our hearing audience should be transcribed in the captions.
+If in doubt, try watching the video with captions enabled and sound muted and see if it makes sense!
+
+### Use `[silence]` when nothing is spoken for a while
+
+If there are no captions, we can assume that there is no significant audio content.
+It's reasonable to let a second or so go by without captions, but if too much time passes, then deaf viewers may start to wonder if the captions have stopped working.
+Don't leave them guessing.
+If 2 seconds go by without any speech, insert a caption containing the text `[silence]`.
+This reassures deaf viewers that they aren't missing out on information.
 
 ### Characters per second (CPS)
 
