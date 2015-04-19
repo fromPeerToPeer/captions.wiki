@@ -13,11 +13,14 @@ When you've finished making your corrections:
 * push your changes to the `proofreading-{guest-name}-captions` branch of your personal fork
 * go to the GitHub page for your repository
 * click the "Branch" button and switch to the `proofreading-{guest-name}-captions` branch
+![Select the branch](https://raw.githubusercontent.com/wiki/fromPeerToPeer/captions/images/selecting-a-branch.png)
+
 * click the "Pull request" button
+![Press the Pull Request button](https://raw.githubusercontent.com/wiki/fromPeerToPeer/captions/images/pull-request-button.jpg)
+
 * ensure that your pull request targets the `proofreading-{guest-name}-captions` branch of the `fromPeerToPeer/captions` base fork
 * Give the PR a title including the episode number (e.g. `#4`) and the timestamps for the portion that you proofread (format: `h:mm-h:mm`)
+![Opening a Pull Request](https://raw.githubusercontent.com/wiki/fromPeerToPeer/captions/images/creating-a-pull-request.png)
+
 * Click the "Create pull request" button
 
-![Select the branch](https://raw.githubusercontent.com/wiki/fromPeerToPeer/captions/images/selecting-a-branch.png)
-![Press the Pull Request button](https://raw.githubusercontent.com/wiki/fromPeerToPeer/captions/images/pull-request-button.jpg)
-![Opening a Pull Request](https://raw.githubusercontent.com/wiki/fromPeerToPeer/captions/images/creating-a-pull-request.png)
