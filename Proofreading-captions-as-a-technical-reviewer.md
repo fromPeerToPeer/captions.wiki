@@ -10,7 +10,8 @@ Before you begin reviewing captions you'll have to:
 
 * download the video (you should receive a link in an email from SendOwl)
 * create your own fork of the captions repository and clone it locally
-* (or if you already have your own fork: pull down the latest changes from the master branch)
+* (or if you already have your own fork: pull down the latest changes from the `fromPeerToPeer` base fork)
+* check out the `proofreading-{guestname}-captions` branch and commit your changes in that branch
 * install the VLC media player
 * open the video and `.srt` files using VLC media player
 
