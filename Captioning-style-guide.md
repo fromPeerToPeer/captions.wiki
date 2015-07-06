@@ -29,6 +29,19 @@ If 3 seconds go by without any speech, insert a caption containing the text `[si
 If the silence continues for a long period, display the `[silence]` caption for 3 seconds then no captions until the next time something is spoken.
 This is to reassure deaf viewers that they aren't missing out on information.
 
+### Use `inaudible` when you can't discern what's spoken
+
+With recorded speech it's sometimes hard to tell what the speaker is saying.
+If you can't make out the words, use `inaudible` as a placeholder.
+
+We'll get a second opinion when the technical reviewers proofread the captions.
+If our tech reviewer is also unable to hear what's being spoken, they'll replace `inaudible` with `[inaudible]`.
+If our tech reviewer can understand what's being spoken, they'll replace `inaudible` with the word(s) that they hear.
+
+In the first draft of captions (before proofreading), use `inaudible` instead of `[inaudible]`.
+In the final draft of captions (which we publish for our customers), all instances of the word `inaudible` should appear in square brackets: `[indaudible]`.
+There's one exception to this rule: if the word 'inaudible' is spoken by the people in the video, then it should appear without the square brackets!
+
 ### Don't omit spoken phrases just because they're visible on screen
 
 If someone reads text aloud that can be seen elsewhere on screen, that text should still be transcribed in the captions. 
