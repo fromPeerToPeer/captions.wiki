@@ -1,12 +1,15 @@
 The best way to submit corrections on Peer to Peer captions is to create a pull request (PR).
 
-## Technical reviewers create a PR against a proofreading branch
+## [Before proofreading] Fork (or update) the captions repository and check out the proofreading branch
 
 * go to [fromPeerToPeer/captions](https://github.com/fromPeerToPeer/captions) and click the fork button
+* (or if you already have a fork of that repository, sync it to bring it up to date)
 * clone your fork of the repository to your workstation
 * check out the branch called `proofreading-{guest-name}-captions` (replacing `{guest-name}` with the name of the guest featured in the video that you're proofreading)
 
 Make your corrections on that branch. (Read our article on [Proofreading captions as a technical reviewer](https://github.com/fromPeerToPeer/captions/wiki/Proofreading-captions-as-a-technical-reviewer) to learn about the kind of corrections we're looking for.) 
+
+## [After proofreading] Create a pull request with your corrections
 
 When you've finished making your corrections:
 
