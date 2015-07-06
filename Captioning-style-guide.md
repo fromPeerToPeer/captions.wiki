@@ -25,8 +25,9 @@ If in doubt, try watching the video with captions enabled and sound muted and se
 If there are no captions, we can assume that there is no significant audio content.
 It's reasonable to let a second or so go by without captions, but if too much time passes, then deaf viewers may start to wonder if the captions have stopped working.
 Don't leave them guessing.
-If 2 seconds go by without any speech, insert a caption containing the text `[silence]`.
-This reassures deaf viewers that they aren't missing out on information.
+If 3 seconds go by without any speech, insert a caption containing the text `[silence]`.
+If the silence continues for a long period, display the `[silence]` caption for 3 seconds then no captions until the next time something is spoken.
+This is to reassure deaf viewers that they aren't missing out on information.
 
 ### Don't omit spoken phrases just because they're visible on screen
 
