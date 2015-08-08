@@ -78,7 +78,7 @@ Suppose that the guest in the video writes this method:
       leaf_count depth: MAX_DEPTH
     end
 
-If they were to dicate the body of that method, the captions might look like this:
+If they were to dictate the body of that method, the captions might look like this:
 
 > leaf count depth is max depth
 
