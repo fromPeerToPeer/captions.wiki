@@ -145,6 +145,8 @@ Our transcriptionist will review your changes and fix any formatting errors that
 (Our transcriptionist also follows guidelines on how long a caption should be visible for.
 You don't need to understand these constraints, but if you're curious you can check out the [Peer to Peer captioning style-guide][style-guide].)
 
+Please modify the formatting of a caption only if you have changed its content. If you change the formatting of a caption whose content is otherwise correct, it adds noise to the diff and makes it harder to review your corrections (see [this commit for example](https://github.com/fromPeerToPeer/captions/pull/82/commits/9c3407ab8cae5cc2bb3c07f0398a10d36e7299b8)).
+
 ## Submit your changes as a pull request
 
 When you've finished reviewing the portion of video you were assigned, you can submit your changes as a [pull request](https://help.github.com/articles/using-pull-requests/).
